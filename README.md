@@ -3,7 +3,7 @@
     Hey there! Nice to see you.
 </h2>
 
-<p>Welcome to my page! <br> I'm Joshua, an aspring full stack and AI/ML engineer currently studying Software Engineering at UNSW.</p>
+<p>Welcome to my page! <br> I'm Joshua, a Software Engineering/Cybersecurity student at UNSW and upcoming engineer at Macquarie Group.</p>
 
 ## Langauges/Frameworks/Tools
 
