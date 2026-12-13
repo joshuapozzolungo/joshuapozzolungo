@@ -1,5 +1,5 @@
-<p>Welcome to my page! <br> I'm Joshua, a Software Engineering/Cybersecurity student at UNSW and upcoming engineer at Macquarie Group.</p>
-
-# Langauges/Frameworks/Tools
-
-# Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="joshuapozzolungo's GitHub profile" src="dark_mode.svg" />
+</picture>
