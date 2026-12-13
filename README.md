@@ -7,28 +7,6 @@
 
 # Langauges/Frameworks/Tools
 
-![Python](https://img.shields.io/badge/-Python-4B8BBE?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-45b8d8?style=flat-square&logo=gnubash&logoColor=whitehttps)
-![JavaScript](https://img.shields.io/badge/-JavaScript-FFDF00?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-Typescript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/-C-659AD3?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-659AD3?style=flat-square&logo=cplusplus&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-2096F3?style=flat-square&logo=css&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-FC4909?style=flat-square&logo=html5&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Lua](https://img.shields.io/badge/-Lua-000080?style=flat-square&logo=lua&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DBFB?style=flat-square&logo=react&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-00BCFF?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node](https://img.shields.io/badge/-Node.JS-61A14F?style=flat-square&logo=nodedotjs&logoColor=white)
-![Next](https://img.shields.io/badge/-Next.JS-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white)
-![Github](https://img.shields.io/badge/-Github-000000?style=flat-square&logo=github&logoColor=white)
-![Tmux](https://img.shields.io/badge/-Tmux-3A3A3A?style=flat-square&logo=tmux&logoColor=white)
-![Neovim](https://img.shields.io/badge/-Neovim-68A23E?style=flat-square&logo=neovim&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-0391E2?style=flat-square&logo=docker&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-2C00F7?style=flat-square&logo=wireshark&logoColor=white)
-![Mongo](https://img.shields.io/badge/-MongoDB-09934E?style=flat-square&logo=mongodb&logoColor=white)
-
 ## Current Projects
 - **[HSC Maths Hub](https://github.com/joshuapozzolungo/nsw-maths-repo)** - Maths Hub for students to access
 - **[Dev Portfolio](https://github.com/joshuapozzolungo/nsw-maths-repo")** - Personal portfolio website
