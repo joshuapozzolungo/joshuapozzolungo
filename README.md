@@ -5,7 +5,7 @@
 
 <p>Welcome to my page! <br> I'm Joshua, a Software Engineering/Cybersecurity student at UNSW and upcoming engineer at Macquarie Group.</p>
 
-## Langauges/Frameworks/Tools
+# Langauges/Frameworks/Tools
 
 ![Python](https://img.shields.io/badge/-Python-4B8BBE?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-45b8d8?style=flat-square&logo=gnubash&logoColor=whitehttps)
