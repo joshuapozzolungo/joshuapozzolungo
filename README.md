@@ -6,7 +6,7 @@
 
 # Languages/Frameworks/Tools
 
-[![My Skills](https://skillicons.dev/icons?i=py,docker,kubernetes,linux,git,nextjs,nodejs,postgres,tailwind,vercel,aws,bash,c,cpp,css,html,js,linux,react,ts&perline=10)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=aws,bash,c,cpp,css,html,js,linux,react,ts&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,docker,kubernetes,linux,git,nextjs,nodejs,postgres,tailwind,vercel,supabase,mongodb&perline=15)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=aws,bash,c,cpp,css,html,js,linux,react,ts,terraform,postman&perline=15)](https://skillicons.dev)
 
 # Projects
