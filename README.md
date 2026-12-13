@@ -11,7 +11,7 @@
 
 # Projects
 
-## Featured Proejcts
-[![GitHub Repo Card](https://githubcard.com/devsoc-unsw/freerooms.svg)](https://githubcard.com/devsoc-unsw/freerooms/card?utm_source=github&utm_medium=readme)
+## Featured Projects 
+[**Freerooms**](https://freerooms.devsoc.app/) - Freerooms is a tool designed to help UNSW students find empty rooms on campus.
 
 ## In-Progress Projects
