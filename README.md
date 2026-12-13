@@ -1,3 +1,8 @@
+# Hey, I'm Josh 👋
+I'm a **Software Engineering / Cybersecurity** student at **UNSW** and a **Cyber Engineer Intern at Macquarie**, 
+based in Sydney. I like working at both ends of security: **breaking things** and **defending them**.
+Outside of that, I'm building a full end-to-end platform for my tutoring business.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
@@ -13,10 +18,10 @@
 
 ## Featured Projects 
 - [**Freerooms**](https://freerooms.devsoc.app/) | Freerooms is a tool designed to help UNSW students find empty rooms on campus.
-- [**Git Recreation***](https://github.com/joshuapozzolungo/git-recreation) | Recreation of Git implemented in Python
+- [**Git Recreation**](https://github.com/joshuapozzolungo/git-recreation) | Recreation of Git implemented in Python
 - [**Secure SME Network**](https://github.com/joshuapozzolungo/network-security) | Analysing common network attacks at each level of the OSI stack.
 - [**UNSW Cybershield**](https://www.unsw.edu.au/challeng/vertically-integrated-projects/explore-vertically-integrated-projects/CyberShield) | Creating AI agents to automate threat detection and mitigation on UNSW campus
-- [**FreeBSD Kernel Rootkit***](https://github.com/joshuapozzolungo/rootkit) | FreeBSD Kernel Rootkit + Rootkit Detector in C
+- [**FreeBSD Kernel Rootkit**](https://github.com/joshuapozzolungo/rootkit) | FreeBSD Kernel Rootkit + Rootkit Detector in C
 - [**Custom Transport Protocol**](https://github.com/joshuapozzolungo/URP) | Custom hybrid UDP/TCP transport layer protocol in python
 
 ## In-Progress Projects
