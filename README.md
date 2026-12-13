@@ -12,6 +12,12 @@
 # Projects
 
 ## Featured Projects 
-[**Freerooms**](https://freerooms.devsoc.app/) - Freerooms is a tool designed to help UNSW students find empty rooms on campus.
+- [**Freerooms**](https://freerooms.devsoc.app/) | Freerooms is a tool designed to help UNSW students find empty rooms on campus.
+- [**Git Recreation***](https://github.com/joshuapozzolungo/git-recreation) | Recreation of Git implemented in Python
+- [**Secure SME Network**](https://github.com/joshuapozzolungo/network-security) | Analysing common network attacks at each level of the OSI stack.
+- [**UNSW Cybershield**](https://www.unsw.edu.au/challeng/vertically-integrated-projects/explore-vertically-integrated-projects/CyberShield) | Creating AI agents to automate threat detection and mitigation on UNSW campus
+- [**FreeBSD Kernel Rootkit***](https://github.com/joshuapozzolungo/rootkit) | FreeBSD Kernel Rootkit + Rootkit Detector in C
+- [**Custom Transport Protocol**](https://github.com/joshuapozzolungo/URP) | Custom hybrid UDP/TCP transport layer protocol in python
 
 ## In-Progress Projects
+- [**Tutor Victory**](https://www.tutorvictory.com.au/) | Creating full end-to-end system for my tutoring business
